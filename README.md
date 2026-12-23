@@ -12,21 +12,11 @@ I work on push-to-talk apps, where someone presses a button and has to be heard 
 - **Real-device test automation**: call scenarios that run unattended across several Android phones, built with Appium and Cucumber
 - **Quality gates**: automated checks and mutation testing, so a green build means something
 - **Failure analysis**: tracing a failed run through logcat, SIP traces and packet captures to its root cause
-- **AI-assisted engineering**: coding agents that work inside clear rules, with a human review before every merge
+- **AI-assisted engineering**: coding agents that work inside clear rules, with people making the final merge decision
 
 ## How I like to ship
 
-```mermaid
-flowchart LR
-    A[Pull request] --> B[Build and unit tests]
-    B --> C[Quality gates]
-    C --> D[Review and merge]
-    D --> E[Real-device run]
-    E --> F[Evidence and report]
-    F -. what we learned .-> A
-    F ~~~ G[" "]
-    style G fill:none,stroke:none
-```
+<img src="./pipeline.png" alt="Delivery loop: pull request, build and unit tests, quality gates, review and merge, real-device run, evidence and report, and what we learned feeds the next pull request" width="100%">
 
 ## Toolbox
 
