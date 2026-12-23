@@ -24,6 +24,8 @@ flowchart LR
     D --> E[Real-device run]
     E --> F[Evidence and report]
     F -. what we learned .-> A
+    F ~~~ G[" "]
+    style G fill:none,stroke:none
 ```
 
 ## Toolbox
