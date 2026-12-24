@@ -11,6 +11,13 @@ I lead a mobile test automation project: I own the architecture, shape the deliv
 
 My background is push-to-talk apps, where someone presses a button and has to be heard right away. That shaped how I think about delivery: a build is only done when it has been proven on a real device, and a failure is only fixed when the evidence says why it happened.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/on-air-dark.svg">
+  <img src="./assets/on-air-light.svg" alt="My last 30 days of GitHub contributions, drawn as a push-to-talk voice waveform" width="100%">
+</picture>
+
+<sub>[![on-air](https://github.com/Harry100KR/Harry100KR/actions/workflows/on-air.yml/badge.svg)](https://github.com/Harry100KR/Harry100KR/actions/workflows/on-air.yml) This card redraws itself every morning. [The script](./scripts/on_air.py), [its tests](./tests/test_on_air.py) and [the workflow](./.github/workflows/on-air.yml) are all in this repository.</sub>
+
 ## What I do
 
 <table>
