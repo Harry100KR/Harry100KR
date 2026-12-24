@@ -22,38 +22,38 @@ My background is push-to-talk apps, where someone presses a button and has to be
 
 <table>
   <tr>
-    <td width="72"><img src="./icons/lead.png" alt="" width="48"></td>
+    <td width="72"><picture><img src="./icons/lead.png" alt="" width="48"></picture></td>
     <td><b>Technical leadership</b><br>Architecture, work breakdown, review standards and the final merge decision</td>
   </tr>
   <tr>
-    <td width="72"><img src="./icons/cicd.png" alt="" width="48"></td>
+    <td width="72"><picture><img src="./icons/cicd.png" alt="" width="48"></picture></td>
     <td><b>CI/CD and quality gates</b><br>GitHub Actions workflows that build, test and gate every pull request, backed by mutation testing</td>
   </tr>
   <tr>
-    <td width="72"><img src="./icons/security.png" alt="" width="48"></td>
+    <td width="72"><picture><img src="./icons/security.png" alt="" width="48"></picture></td>
     <td><b>Pipeline security</b><br>Secret and identifier scanning, pinned dependencies and tightly limited agent permissions</td>
   </tr>
   <tr>
-    <td width="72"><img src="./icons/devices.png" alt="" width="48"></td>
+    <td width="72"><picture><img src="./icons/devices.png" alt="" width="48"></picture></td>
     <td><b>Real-device test automation</b><br>Call scenarios designed to run unattended on real Android phones and judged by fixed rules</td>
   </tr>
   <tr>
-    <td width="72"><img src="./icons/rca.png" alt="" width="48"></td>
+    <td width="72"><picture><img src="./icons/rca.png" alt="" width="48"></picture></td>
     <td><b>Protocol-level root cause analysis</b><br>Tracing failures through logcat, SIP and packet captures, checked against 3GPP specifications</td>
   </tr>
   <tr>
-    <td width="72"><img src="./icons/cert.png" alt="" width="48"></td>
+    <td width="72"><picture><img src="./icons/cert.png" alt="" width="48"></picture></td>
     <td><b>Certification readiness</b><br>Preparing mission-critical voice clients for GCF testing</td>
   </tr>
   <tr>
-    <td width="72"><img src="./icons/ai.png" alt="" width="48"></td>
+    <td width="72"><picture><img src="./icons/ai.png" alt="" width="48"></picture></td>
     <td><b>AI-assisted engineering</b><br>Coding agents that work inside clear rules, with people making the final call</td>
   </tr>
 </table>
 
 ## How I like to ship
 
-<img src="./pipeline.png" alt="Delivery loop: pull request, build and unit tests, quality gates, review and merge, real-device run, evidence and report, and what we learned feeds the next pull request" width="100%">
+<picture><img src="./pipeline.png" alt="Delivery loop: pull request, build and unit tests, quality gates, review and merge, real-device run, evidence and report, and what we learned feeds the next pull request" width="100%"></picture>
 
 ## Toolbox
 
@@ -78,4 +78,4 @@ Running tests on real devices in CI, taming flaky tests, debugging VoIP and SIP,
 
 📫 **bhs9606@gmail.com**
 
-<sub>Most of my work lives in private repositories, so you will see the activity here but not the code.</sub>
+<sub>Most of my work lives in private repositories, so you will see that activity here but not the code. The pipeline behind the on-air card is the part you can read.</sub>
