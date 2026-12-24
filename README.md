@@ -1,18 +1,48 @@
-<img src="./banner.png" alt="Harry100KR banner: a pixel-art baby with a headset, a pacifier and a yellow walkie-talkie" width="100%">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./banner.png">
+  <img src="./banner.gif" alt="Harry100KR, DevOps engineer and technical lead. A chubby-cheeked pixel-art baby with a headset, a pacifier and a yellow walkie-talkie, next to a moving voice waveform and three checks turning green" width="100%">
+</picture>
 
 # Hi, I'm Harry 👋
 
-**DevOps engineer focused on CI/CD and test automation**, with a background in Android and mission-critical voice.
+**DevOps engineer and technical lead for test automation**, with deep roots in Android and mission-critical voice.
 
-I work on push-to-talk apps, where someone presses a button and has to be heard right away. That shaped how I think about delivery: a build is only done when it has been proven on a real device, and a failure is only fixed when the evidence says why it happened.
+I lead a mobile test automation project: I own the architecture, shape the delivery pipeline and decide what gets merged.
+
+My background is push-to-talk apps, where someone presses a button and has to be heard right away. That shaped how I think about delivery: a build is only done when it has been proven on a real device, and a failure is only fixed when the evidence says why it happened.
 
 ## What I do
 
-- **CI/CD pipelines**: GitHub Actions workflows that build, test and gate every pull request before it reaches `main`
-- **Real-device test automation**: call scenarios that run unattended across several Android phones, built with Appium and Cucumber
-- **Quality gates**: automated checks and mutation testing, so a green build means something
-- **Failure analysis**: tracing a failed run through logcat, SIP traces and packet captures to its root cause
-- **AI-assisted engineering**: coding agents that work inside clear rules, with people making the final merge decision
+<table>
+  <tr>
+    <td width="72"><img src="./icons/lead.png" alt="" width="48"></td>
+    <td><b>Technical leadership</b><br>Architecture, work breakdown, review standards and the final merge decision</td>
+  </tr>
+  <tr>
+    <td width="72"><img src="./icons/cicd.png" alt="" width="48"></td>
+    <td><b>CI/CD and quality gates</b><br>GitHub Actions workflows that build, test and gate every pull request, backed by mutation testing</td>
+  </tr>
+  <tr>
+    <td width="72"><img src="./icons/security.png" alt="" width="48"></td>
+    <td><b>Pipeline security</b><br>Secret and identifier scanning, pinned dependencies and tightly limited agent permissions</td>
+  </tr>
+  <tr>
+    <td width="72"><img src="./icons/devices.png" alt="" width="48"></td>
+    <td><b>Real-device test automation</b><br>Call scenarios designed to run unattended on real Android phones and judged by fixed rules</td>
+  </tr>
+  <tr>
+    <td width="72"><img src="./icons/rca.png" alt="" width="48"></td>
+    <td><b>Protocol-level root cause analysis</b><br>Tracing failures through logcat, SIP and packet captures, checked against 3GPP specifications</td>
+  </tr>
+  <tr>
+    <td width="72"><img src="./icons/cert.png" alt="" width="48"></td>
+    <td><b>Certification readiness</b><br>Preparing mission-critical voice clients for GCF testing</td>
+  </tr>
+  <tr>
+    <td width="72"><img src="./icons/ai.png" alt="" width="48"></td>
+    <td><b>AI-assisted engineering</b><br>Coding agents that work inside clear rules, with people making the final call</td>
+  </tr>
+</table>
 
 ## How I like to ship
 
@@ -22,8 +52,8 @@ I work on push-to-talk apps, where someone presses a button and has to be heard 
 
 | Area | Tools |
 |---|---|
-| CI/CD | GitHub Actions, Git, Maven, PowerShell |
-| Test automation | Appium, Cucumber, ADB |
+| CI/CD | GitHub Actions, Git, Maven, PowerShell, gitleaks |
+| Test automation | Appium, Cucumber, JUnit, Allure, ADB |
 | Languages | Java, Python |
 | Telecom | SIP, 3GPP MCPTT, Wireshark |
 | Learning now | Docker, Kubernetes, cloud, infrastructure as code |
