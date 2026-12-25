@@ -18,6 +18,13 @@ My background is push-to-talk apps, where someone presses a button and has to be
 
 <sub>[![on-air](https://github.com/Harry100KR/Harry100KR/actions/workflows/on-air.yml/badge.svg)](https://github.com/Harry100KR/Harry100KR/actions/workflows/on-air.yml) This card redraws itself every morning. [The script](./scripts/on_air.py), [its tests](./tests/test_on_air.py) and [the workflow](./.github/workflows/on-air.yml) are all in this repository.</sub>
 
+## What I write
+
+[**Harry100KR Notes**](https://harry100kr.github.io) is my blog about test automation, delivery pipelines and AI agents.
+
+- [I gave AI 28 failed tests with known causes](https://harry100kr.github.io/posts/ai-test-failure-triage/): how often three models named the wrong cause, and what helped
+- [Drawing my GitHub activity as a push-to-talk waveform](https://harry100kr.github.io/posts/on-air-card/): how the card above works
+
 ## What I do
 
 <table>
@@ -78,4 +85,4 @@ Running tests on real devices in CI, taming flaky tests, debugging VoIP and SIP,
 
 📫 **bhs9606@gmail.com**
 
-<sub>Most of my work lives in private repositories, so you will see that activity here but not the code. The pipeline behind the on-air card is the part you can read.</sub>
+<sub>Most of my work lives in private repositories, so you will see that activity here but not the code. The on-air card and [the blog](https://github.com/Harry100KR/harry100kr.github.io) are the parts you can read.</sub>
