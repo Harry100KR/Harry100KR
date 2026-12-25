@@ -34,7 +34,7 @@ My background is push-to-talk apps, where someone presses a button and has to be
   </tr>
   <tr>
     <td width="72"><picture><img src="./icons/cicd.png" alt="" width="48"></picture></td>
-    <td><b>CI/CD and quality gates</b><br>GitHub Actions workflows that build, test and gate every pull request, backed by mutation testing</td>
+    <td><b>CI/CD and quality gates</b><br>GitHub Actions workflows that build, test and gate every pull request, backed by mutation testing. <a href="https://github.com/Harry100KR/harry100kr.github.io/blob/main/.github/workflows/site.yml">A public example</a></td>
   </tr>
   <tr>
     <td width="72"><picture><img src="./icons/security.png" alt="" width="48"></picture></td>
@@ -54,7 +54,7 @@ My background is push-to-talk apps, where someone presses a button and has to be
   </tr>
   <tr>
     <td width="72"><picture><img src="./icons/ai.png" alt="" width="48"></picture></td>
-    <td><b>AI-assisted engineering</b><br>Coding agents that work inside clear rules, with people making the final call</td>
+    <td><b>AI-assisted engineering</b><br>Coding agents that work inside clear rules, with people making the final call. <a href="https://harry100kr.github.io/posts/ai-test-failure-triage/">How I tested what they get wrong</a></td>
   </tr>
 </table>
 
