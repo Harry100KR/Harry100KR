@@ -16,14 +16,18 @@ My background is push-to-talk apps, where someone presses a button and has to be
   <img src="./assets/on-air-light.svg" alt="My last 30 days of GitHub contributions, drawn as a push-to-talk voice waveform" width="100%">
 </picture>
 
-<sub>[![on-air](https://github.com/Harry100KR/Harry100KR/actions/workflows/on-air.yml/badge.svg)](https://github.com/Harry100KR/Harry100KR/actions/workflows/on-air.yml) This card redraws itself every morning. [The script](./scripts/on_air.py), [its tests](./tests/test_on_air.py) and [the workflow](./.github/workflows/on-air.yml) are all in this repository.</sub>
+<sub>[![on-air](https://github.com/Harry100KR/Harry100KR/actions/workflows/on-air.yml/badge.svg)](https://github.com/Harry100KR/Harry100KR/actions/workflows/on-air.yml) This card redraws itself every morning. [The script](./scripts/on_air.py), [its tests](./tests/test_on_air.py) and [the workflow](./.github/workflows/on-air.yml) are all in this repository, and [a post](https://harry100kr.github.io/posts/on-air-card/) explains how it works.</sub>
 
 ## What I write
 
 [**Harry100KR Notes**](https://harry100kr.github.io) is my blog about test automation, delivery pipelines and AI agents.
 
 - [I gave AI 28 failed tests with known causes](https://harry100kr.github.io/posts/ai-test-failure-triage/): how often three models named the wrong cause, and what helped
-- [Drawing my GitHub activity as a push-to-talk waveform](https://harry100kr.github.io/posts/on-air-card/): how the card above works
+- [Agents pushed every release fix to main until I wrote the rule down](https://harry100kr.github.io/posts/agent-rules-or-guard/): what 135 runs did with no rule, a written rule and a command guard
+- [The mutation score stayed at 80% while the tests lost a bug](https://harry100kr.github.io/posts/mutation-score-gate/): why a score alone is a weak gate
+- [Java's HttpClient can hide "Connection refused"](https://harry100kr.github.io/posts/java-httpclient-connection-refused/): what Java 17, 21 and 25 report instead, and how to check for it
+
+[All posts](https://harry100kr.github.io/posts/)
 
 ## What I do
 
@@ -34,11 +38,11 @@ My background is push-to-talk apps, where someone presses a button and has to be
   </tr>
   <tr>
     <td width="72"><picture><img src="./icons/cicd.png" alt="" width="48"></picture></td>
-    <td><b>CI/CD and quality gates</b><br>GitHub Actions workflows that build, test and gate every pull request, backed by mutation testing. <a href="https://github.com/Harry100KR/harry100kr.github.io/blob/main/.github/workflows/site.yml">A public example</a></td>
+    <td><b>CI/CD and quality gates</b><br>GitHub Actions workflows that build, test and gate every pull request, backed by <a href="https://harry100kr.github.io/posts/mutation-score-gate/">mutation testing</a>. <a href="https://github.com/Harry100KR/harry100kr.github.io/blob/main/.github/workflows/site.yml">A public example</a></td>
   </tr>
   <tr>
     <td width="72"><picture><img src="./icons/security.png" alt="" width="48"></picture></td>
-    <td><b>Pipeline security</b><br>Secret and identifier scanning, pinned dependencies and tightly limited agent permissions</td>
+    <td><b>Pipeline security</b><br>Secret and identifier scanning, pinned dependencies and <a href="https://harry100kr.github.io/posts/coding-agent-command-limits/">tightly limited agent permissions</a></td>
   </tr>
   <tr>
     <td width="72"><picture><img src="./icons/devices.png" alt="" width="48"></picture></td>
